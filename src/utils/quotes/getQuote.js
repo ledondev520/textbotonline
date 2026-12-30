@@ -705,7 +705,7 @@ const quotes = [
  * @returns {Quote} The randomly selected quote.
  */
 export const getQuote = () => {
-  const quoteIndex = Math.floor(Math.random() * 100 + 50);
+  const quoteIndex = Math.floor(Math.random() * quotes.length);
   const randomQuote = quotes[quoteIndex];
   return randomQuote;
 };
