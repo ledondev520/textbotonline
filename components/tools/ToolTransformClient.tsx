@@ -159,8 +159,8 @@ export default function ToolTransformClient({
           onUndo={undo}
           onRedo={redo}
           onClear={() => dispatch({ type: "CLEAR" })}
-          onPasteText={(text) => dispatch({ type: "SET_BOTH", value: text })}
-          onUploadText={(text) => dispatch({ type: "SET_BOTH", value: text })}
+          onPasteText={(text) => dispatch({ type: "SET_INPUT", value: text })}
+          onUploadText={(text) => dispatch({ type: "SET_INPUT", value: text })}
         />
 
         <section
